@@ -1,0 +1,89 @@
+{
+  "homepage": 
+  [
+    {
+      "image": "images/SkyNMountains.png",
+      "title": "Helping people reach their fullest potential!",
+      "subtitle": "Providing excellent service in Northeastern Wisconsin for over 50 years combined.",
+      "description": "We are currently serving: Outagamie, Winnebago, Fond du Lac, Brown, Waupaca, Calumet and Green Lake Counties."
+    }
+  ],
+  "contactpage": 
+  [
+    {
+      "icon": "bi-clock",
+      "title": "Hours",
+      "details": [
+        "Mon - Thur: 8am - 5pm",
+        "Fri: 8am - 2pm"
+      ]
+    },
+    {
+      "icon": "bi-telephone",
+      "title": "Phone",
+      "details": [
+        "Phone: 920.858.2900",
+        "Emergency: 920.858.2749"
+      ]
+    },
+    {
+      "icon": "bi-envelope",
+      "title": "Email",
+      "details": ["info@gotinc.org"]
+    },
+    {
+      "icon": "bi-geo-alt",
+      "title": "Address",
+      "details": [
+        "P.O. Box 1753",
+        "Appleton, Wisconsin 54912",
+        "Fax: 866.458.3923"
+      ]
+    },
+    {
+      "background": "images/bg1.png",
+      "footer": "©2024 by Guardians of Tomorrow, Inc."
+    }
+  ],
+  "mtteampage":
+  [
+    {
+      "image": "images/Julie.jpg",
+      "name": "Julie Ihlenfeldt",
+      "title": "Program Director",
+      "description": "Julie graduated from the University of Wisconsin-Green Bay with a degree in Human Services.  Julie has over 25 years experience working within the social services system primarily in the residential field assisting special needs individuals."
+    },
+    {
+      "image": "images/Heidi.jpg",
+      "name": "Heidi Basford Kerkhof",
+      "title": "Program Manager",
+      "description": "Heidi has a Bachelor of Science in Psychology from University of Wisconsin-Oshkosh.  Heidi has been serving individuals with Traumatic Brain Injury, Developmental Disabilities, Physical Limitations and Mental Illness for over 25 years in Outagamie and Winnebago Counties.  Heidi has served as president on the National Alliance for Mental Illness in Oshkosh (NAMI), Committee on Aging (a sub committee of the Oshkosh Common Council) and is an active member of Outagamie and Winnebago County Elder Abuse CCR."
+    },
+    {
+      "image": "images/Jennifer.jpg",
+      "name": "Jennifer Bucher",
+      "title": "Lead Financial Case Manager",
+      "description": "Jennifer graduated from University of Wisconsin-Green Bay with a bachelor degree in Human Development. Jennifer has worked with disabled individuals for 15 years."
+    },
+    {
+      "image": "images/char.jpg",
+      "name": "Sherri Banker",
+      "title": "Case Manager",
+      "description": "Sherri has been working with adults with disabilities and the elderly since 1983.  Sherri's passion is helping people make their day better.  Sherri enjoys helping people work to their highest potential."
+    },
+    {
+      "image": "images/Dean.jpg",
+      "name": "Dean Ihlenfeldt",
+      "title": "Case Manager",
+      "description": "Dean graduated from the University of Wisconsin- Eau Claire with a degree in Business, and have over 25 years of experience working with individuals with disabilities.  I am passionate about creating an inclusive environment where everyone feels comfortable and receives the assistance they need. "
+    }
+  ],
+  "about": 
+    [
+        {
+            "title": "Our Mission Statement",
+            "subtitle": "Provide superior guardianship services through open communication, honesty and respect for the individuals we serve.",
+            "description": "Guardians of Tomorrow, Inc is a 501(c)(3) corporate guardianship agency designed to assist vulnerable individuals with decision making in health, living needs, and financial matters. We serve adults and minors in providing services of the person, of the estate, power of attorney, representative payee, and conservatorship."
+        }
+    ]
+}

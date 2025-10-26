@@ -1,0 +1,208 @@
+body {
+  margin-left: 280px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+/* HomePage */
+.homepage {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Background image */
+.homepage-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.7);
+  z-index: 1;
+}
+
+/* Text layout */
+.homepage-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff;
+  z-index: 2;
+  text-shadow: 0 3px 6px rgba(0, 0, 0, 0.6);
+  padding: 1rem;
+  max-width: 800px;
+}
+
+/* Title placement */
+.homepage-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.homepage-subtitle {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+/* Contact page */
+.contact-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.4);
+  z-index: 0;
+}
+
+.contact-page {
+  position: relative;
+  min-height: 100vh;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.contact-container {
+  position: relative;
+  z-index: 2;
+
+}
+
+.contact-footer {
+  color: #ffffff;
+  font-size: 0.9rem;
+  text-align: center;
+  position: fixed;
+  bottom: 2rem;
+  left: 280px;
+  right: 0;
+  opacity: 0.9;
+}
+
+/* Team Page */
+/* Team Page Background */
+.team-section {
+  position: absolute;
+  top: 0;
+  left: 280px;
+  right: 0;
+  background: linear-gradient(145deg, #1c1c1c, #2f3640);
+  background-size: cover;
+  background-position: center;
+  
+  z-index: 0;
+  color: #fff;
+  padding: 80px 0;
+  
+  
+}
+
+/* Centering */
+#team-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Profile styling */
+#team-content img {
+  border: 4px solid #69c3ff;
+  transition: transform 0.3s ease;
+}
+
+#team-content img:hover {
+  transform: scale(1.05);
+}
+
+#team-content h4 {
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+#team-content h6 {
+  font-weight: 500;
+}
+
+#team-content p {
+  line-height: 1.5;
+}
+
+.team-photo {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #4f87ff; /* or your accent color */
+}
+/* About Page */
+#aboutpage-content {
+  background: radial-gradient(circle at top, #2a004f, #0d0d1a 80%);
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;            /* fill full screen height */
+  display: flex;                /* use flexbox */
+  justify-content: center;      /* horizontally center */
+  align-items: center;          /* vertically center */
+  text-align: center;           /* center text */
+  flex-direction: column;       /* stack items vertically */
+  padding: 0; 
+  margin-left: -280px;                  /* remove extra spacing */
+}
+
+#aboutpage-content .homepage-text {
+  background: rgba(255, 255, 255, 0.9);
+  max-width: 1000px;
+  padding: 80px 60px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  color: #000000;
+  text-align: center;
+  margin-left: 100px;
+  margin-right: -200px;
+}
+
+#aboutpage-content .homepage-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.2rem;
+  font-weight: 800;
+  color: #000000;
+  margin-bottom: 25px;
+  text-shadow: 2px 3px 5px rgba(0, 0, 0, 0);
+}
+
+#aboutpage-content .homepage-subtitle {
+  font-family: 'Lato', sans-serif;
+  font-size: 1.6rem;
+  color: #000000;
+  font-weight: 400;
+  margin-bottom: 25px;
+  line-height: 1.5;
+  text-shadow: 0 3px 6px rgba(0, 0, 0, 0);
+}
+
+#aboutpage-content .homepage-desc {
+  font-family: 'Lato', sans-serif;
+  font-size: 1.15rem;
+  line-height: 1.9;
+  color: #000000;
+  margin-top: 10px;
+    text-shadow: 0 3px 6px rgba(0, 0, 0, 0);
+}
+
+#aboutpage-content .homepage-subtitle,
+#aboutpage-content .homepage-desc {
+  text-align: center;
+}
